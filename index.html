@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Dedication</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Playfair Display', serif;
+            line-height: 1.6;
+            color: #333;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        section {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 1s ease, transform 1s ease;
+        }
+
+        section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Section 1: Disclaimer */
+        #disclaimer {
+            background-color: #000;
+            color: #fff;
+            text-align: center;
+        }
+
+        #disclaimer .main-text {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        #disclaimer .sub-text {
+            font-size: 1rem;
+            opacity: 0.8;
+        }
+
+        /* Section 2: Dedication */
+        #dedication {
+            background-color: #f5efe6;
+            text-align: center;
+        }
+
+        #dedication .text {
+            font-size: 2rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            line-height: 1.4;
+        }
+
+        /* Section 3: Main Letter */
+        #letter {
+            background-color: #fff;
+            max-width: 600px;
+            width: 100%;
+            text-align: left;
+            padding: 40px;
+        }
+
+        #letter p {
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+        }
+
+        /* Section 4: Birthday Wish */
+        #wish {
+            background-color: #fafafa;
+            text-align: center;
+        }
+
+        #wish .text {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            max-width: 500px;
+        }
+
+        /* Mobile-first adjustments */
+        @media (max-width: 768px) {
+            #disclaimer .main-text {
+                font-size: 2rem;
+            }
+
+            #dedication .text {
+                font-size: 1.5rem;
+            }
+
+            #letter {
+                padding: 20px;
+                font-size: 1rem;
+            }
+
+            #wish .text {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <section id="disclaimer">
+        <div class="main-text">DON’T READ ALOUD.</div>
+        <div class="sub-text">Read this when you’re alone.</div>
+    </section>
+
+    <section id="dedication">
+        <div class="text">
+            TO THE GIRL<br>
+            WHO DESERVES<br>
+            ALL THE HAPPINESS<br>
+            AND LOVE
+        </div>
+    </section>
+
+    <section id="letter">
+        <p>Mine Captain Didi,</p>
+
+        <p>It’s been 6 long years since we met — or rather, since we came close to each other. Isn’t it wonderful? Like we were never supposed to be this kind of friends.</p>
+
+        <p>You were the class monitor no one asked for. You were the girl who complained against us every time. I literally hated you back then (though honestly, I was scared of you more than anything).</p>
+
+        <p>But as they say, every best friendship begins with a সাপে–নেউলে সম্পর্ক.</p>
+
+        <p>Then the lockdown happened. We were in 9th grade. We drifted away from everyone — our class, our friend circles. And somehow, in 10th grade, you came closer to me.</p>
+
+        <p>I still don’t know how we started talking. But slowly, something magical happened.</p>
+
+        <p>Those long phone calls, endless texts, sharing literally everything — they made me realise you were special. Not ordinary at all.</p>
+
+        <p>Then came 11 and 12 — a devastation. Toxic people, my frustration, class politics, my love life… we drifted apart.</p>
+
+        <p>I still remember the time you once called me your best friend. You shared every little thing with me. And I — a complete idiot — lost my place in your heart.</p>
+
+        <p>But I’m grateful the universe never truly disconnected us.</p>
+
+        <p>I never imagined you would become this person in my life — someone I now call family. I genuinely can’t imagine my life without you.</p>
+
+        <p>Hell yeah — that’s true.</p>
+
+        <p>You’re a god-gifted girl. The best thing that happened to me in 10th grade. And maybe we were always meant to stay connected, because the universe brought us back together in college.</p>
+
+        <p>I swear —<br>
+        I’ll never lose you,<br>
+        I’ll never hurt you,<br>
+        and I’ll always love you.</p>
+    </section>
+
+    <section id="wish">
+        <div class="text">
+            HAPPY 20TH BIRTHDAY, MADAM!<br><br>
+            May the universe bless you with its very best.<br>
+            May Nataraja bless you with all his power.<br>
+            May the purest version of love find you soon.<br>
+            May we never drift apart.<br>
+            May all your dreams come true.<br>
+            And may God bless you with a happy, peaceful, and prosperous life.<br><br>
+            I love you to the moon and back.
+        </div>
+    </section>
+
+    <script>
+        // Minimal JS for fade-in on scroll
+        const sections = document.querySelectorAll('section');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        sections.forEach(section => observer.observe(section));
+    </script>
+</body>
+</html>
